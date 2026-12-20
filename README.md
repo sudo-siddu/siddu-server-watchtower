@@ -17,8 +17,9 @@ Technical Domains
 - Incident Management and Root Cause Analysis
 - IT Operations and Preventive Maintenance
 
-Project Structure
+## Project Structure
 
+```text
 server-watchtower/
 ├── windows-server/
 │   ├── active-directory/
@@ -59,7 +60,7 @@ Practical exercises, reference walkthroughs, and simulated troubleshooting scena
 
 Author
 
-Siday Khilare
+Sidaray Khilare
 
 IT Operations | Systems Administration | Infrastructure Support
 
